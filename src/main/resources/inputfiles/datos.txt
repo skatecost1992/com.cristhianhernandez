@@ -1,0 +1,4 @@
+Nombre; correo; casa
+Crsithian; ing.cristhianher.gmail.com; 37
+Crsithian; ing.cristhianher.gmail.com; 37
+Crsithian; ing.cristhianher.gmail.com; 37
